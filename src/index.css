@@ -1,0 +1,125 @@
+/* Cuaderno de viajero. Mobile first.
+   Manuscrita (Caveat) solo en títulos; el resto en tipografía legible. */
+:root {
+  --papel: #f6efdc;
+  --hoja: #fffdf6;
+  --borde: #d9ccaa;
+  --tinta: #2b2a28;
+  --tinta-suave: #5a5446;
+  --acento: #a8402a; /* visitado, botones */
+  --deseo: #1f6f78; /* quiero ir */
+  --error: #9b1c1c;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.55;
+  color: var(--tinta);
+  background: var(--papel);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background-color: var(--papel);
+  /* renglones tenues, como un cuaderno */
+  background-image: linear-gradient(rgba(120, 100, 60, 0.08) 1px, transparent 1px);
+  background-size: 100% 30px;
+  min-height: 100vh;
+}
+a { color: var(--acento); }
+:focus-visible { outline: 3px solid var(--deseo); outline-offset: 2px; }
+
+.pagina { max-width: 960px; margin: 0 auto; padding: 1rem 1rem 3rem; }
+.pagina-angosta { max-width: 520px; }
+.pagina-lectura { max-width: 720px; }
+
+.titulo { font-family: 'Caveat', 'Segoe Print', cursive; font-weight: 700; line-height: 1.1; color: var(--tinta); }
+h1.titulo { font-size: clamp(2.6rem, 9vw, 3.8rem); margin: 0.2em 0; }
+h2.titulo { font-size: 2.1rem; margin: 1.2em 0 0.4em; }
+.subtitulo { margin: 0; color: var(--tinta-suave); }
+.cabecera { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 0.75rem; }
+.aviso { color: var(--tinta-suave); }
+.meta { color: var(--tinta-suave); margin-top: -0.25rem; }
+
+/* ---- Botones y formularios ---- */
+button, .boton {
+  font: inherit; font-weight: 600; display: inline-block; text-decoration: none; text-align: center;
+  padding: 0.7rem 1.25rem; min-height: 48px; border: 2px solid var(--acento); border-radius: 8px;
+  background: var(--acento); color: #fff; cursor: pointer;
+}
+button.secundario, .boton.secundario { background: var(--hoja); color: var(--tinta); border-color: #8a7f66; }
+button.peligro { background: var(--hoja); color: var(--error); border-color: var(--error); }
+button:disabled { opacity: 0.55; cursor: default; }
+.formulario { display: grid; gap: 1rem; }
+label { display: grid; gap: 0.25rem; font-weight: 600; }
+input, textarea { font: inherit; padding: 0.75rem; border: 1px solid #8a7f66; border-radius: 8px; background: var(--hoja); color: var(--tinta); }
+textarea { resize: vertical; }
+small { font-weight: 400; color: var(--tinta-suave); }
+fieldset { border: 1px solid #8a7f66; border-radius: 8px; display: flex; gap: 1.5rem; }
+.radio { display: flex; flex-direction: row; align-items: center; gap: 0.5rem; font-weight: 400; min-height: 48px; }
+.radio input { width: 1.4rem; height: 1.4rem; }
+.fila { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; }
+.error { color: var(--error); background: #fde8e8; padding: 0.75rem; border-radius: 8px; }
+.ok { color: #14532d; background: #dcfce7; padding: 0.75rem; border-radius: 8px; }
+
+/* ---- Admin ---- */
+.barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.lista-admin { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.lista-admin li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem; background: var(--hoja); border: 1px solid var(--borde); border-radius: 8px; padding: 0.75rem; }
+.acciones { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; }
+.etiqueta { display: inline-block; font-size: 0.8rem; padding: 0.1rem 0.5rem; border-radius: 99px; background: #e5dfcb; }
+.etiqueta.pub { background: #dcfce7; color: #14532d; }
+.mini-mapa { height: 260px; border-radius: 8px; border: 1px solid #8a7f66; }
+.pin-admin { width: 28px; height: 28px; background: var(--acento); border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 1px 4px rgba(0,0,0,.5); }
+.fotos-admin { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.75rem; }
+.fotos-admin li { position: relative; display: grid; gap: 0.4rem; }
+.fotos-admin img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.fotos-admin .etiqueta { position: absolute; top: 6px; left: 6px; background: var(--acento); color: #fff; }
+
+/* ---- Contadores, mapa y leyenda ---- */
+.contadores { display: flex; gap: 1rem; margin: 1rem 0; }
+.contadores div { flex: 1; display: grid; text-align: center; background: var(--hoja); border: 1px solid var(--borde); border-radius: 8px; padding: 0.5rem; box-shadow: 0 2px 0 var(--borde); }
+.contadores strong { font-family: 'Caveat', cursive; font-size: 3rem; line-height: 1; color: var(--acento); }
+.mapa { height: 65vh; min-height: 340px; border-radius: 8px; border: 4px solid var(--hoja); outline: 1px solid var(--borde); box-shadow: 0 3px 10px rgba(60, 40, 0, .25); z-index: 0; }
+.leyenda { list-style: none; display: flex; gap: 1.5rem; padding: 0; margin: 0.75rem 0; }
+.leyenda li { display: flex; align-items: center; gap: 0.5rem; }
+.muestra { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; color: #fff; font-size: 14px; font-weight: 700; }
+.muestra-visitado { background: var(--acento); }
+.muestra-deseo { background: var(--deseo); }
+.pin { width: 34px; height: 34px; border: 3px solid #fff; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); box-shadow: 0 1px 5px rgba(0,0,0,.55); display: grid; place-items: center; }
+.pin span { transform: rotate(45deg); color: #fff; font-size: 14px; font-weight: 700; }
+.pin-visitado { background: var(--acento); }
+.pin-deseo { background: var(--deseo); }
+.popup { min-width: 180px; font-family: system-ui, sans-serif; }
+.popup-lugar { margin: 0 0 0.5rem; font-weight: 700; }
+.popup-viaje { border-top: 1px solid #ddd; padding: 0.5rem 0; }
+.popup-viaje img { width: 100%; max-height: 120px; object-fit: cover; border: 4px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); box-sizing: border-box; }
+.popup-viaje h3 { margin: 0.4rem 0 0; font-size: 1rem; }
+.popup-fecha { margin: 0 0 0.25rem; color: var(--tinta-suave); font-size: 0.85rem; }
+.popup-viaje a { display: inline-block; padding: 0.5rem 0; font-weight: 600; color: var(--acento); }
+
+/* ---- Lista de viajes ---- */
+.lista-viajes { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.lista-viajes a { display: flex; gap: 0.9rem; align-items: center; background: var(--hoja); border: 1px solid var(--borde); border-radius: 8px; padding: 0.6rem; text-decoration: none; color: inherit; min-height: 64px; }
+.lista-viajes a:hover { border-color: var(--acento); }
+.lista-viajes img, .lista-viajes .sin-foto { width: 76px; height: 76px; flex: none; object-fit: cover; border: 4px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.35); transform: rotate(-2deg); }
+.lista-viajes li:nth-child(even) img { transform: rotate(2deg); }
+.lista-viajes .sin-foto { display: grid; place-items: center; background: #e5dfcb; font-size: 1.5rem; }
+.lista-viajes a > div:last-child { display: grid; }
+.lista-viajes span { color: var(--tinta-suave); font-size: 0.9rem; }
+
+/* ---- Entrada de viaje ---- */
+.relato { white-space: pre-line; font-size: 1.1rem; line-height: 1.75; margin: 1.5rem 0; }
+.galeria { list-style: none; padding: 0.5rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1.5rem; }
+.galeria li { background: #fff; padding: 0.6rem 0.6rem 2.2rem; box-shadow: 0 3px 8px rgba(60,40,0,.3); transform: rotate(-1.5deg); transition: transform .2s; }
+.galeria li:nth-child(even) { transform: rotate(1.8deg); }
+.galeria li:nth-child(3n) { transform: rotate(-0.6deg); }
+.galeria li:hover { transform: rotate(0) scale(1.02); }
+.galeria img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; }
+@media (prefers-reduced-motion: reduce) { .galeria li { transition: none; } }
+
+/* ---- Carta de bienvenida ---- */
+.carta { border: 0; padding: 0; background: transparent; max-width: min(92vw, 560px); max-height: 90vh; overflow: auto; color: var(--tinta); }
+.carta::backdrop { background: rgba(40, 28, 10, 0.65); }
+.carta-hoja { background: var(--hoja); background-image: linear-gradient(rgba(120,100,60,.1) 1px, transparent 1px); background-size: 100% 32px; border: 1px solid var(--borde); border-radius: 6px; padding: 1.5rem 1.5rem 1.75rem; box-shadow: 0 8px 30px rgba(0,0,0,.4); }
+.carta-hoja p { font-size: 1.1rem; line-height: 32px; margin: 0 0 32px; }
+.carta-hoja h2.titulo { margin-top: 0; font-size: 2.4rem; }
+.carta-firma { text-align: right; font-style: italic; }
+.carta-hoja button { width: 100%; }

@@ -1,0 +1,182 @@
+[
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-14",
+    "ciudad": "San Miguel de Tucumán",
+    "pais": "Argentina",
+    "lat": -26.8083,
+    "lng": -65.2176,
+    "titulo": "Partir y volver a casa",
+    "relato": "Partir (14/10)\nDejar mi casa para comenzar el camino. Viaje a Buenos Aires y noche allí antes del vuelo. Como toda peregrinación, habrá un momento concreto en el que habrá que cerrar una puerta, cargar la mochila y animarse a salir.\n\nVolver a casa (12/11)\nDespués de casi un mes, vuelo hacia Tucumán. Volver a mi tierra, a mi gente, a mi trabajo, a mis responsabilidades y a mi vida cotidiana. Porque una peregrinación cristiana no termina cuando uno llega al santuario: termina cuando aquello que vivió empieza a transformar la manera en que vuelve a vivir."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-16",
+    "ciudad": "Madrid",
+    "pais": "España",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "titulo": "El encuentro y el cierre del círculo",
+    "relato": "El encuentro (16/10)\nLlegada por la mañana. Primeras horas recorriendo Madrid tranquilamente. Cerca de las 14:00 llegará uno de los primeros regalos del viaje: reencontrarme con mi familia. Por la tarde iremos juntos al Museo Reina Sofía. El viaje empieza recordándome que ningún camino verdaderamente importante se hace solo.\n\nCerrar el círculo europeo (02/11)\nRegreso a Madrid, donde comenzó Europa. Última tarde y última noche: Gran Vía, Cibeles, Retiro, Sol, Plaza Mayor o simplemente caminar. Mirar hacia atrás y empezar a comprender cuánto ocurrió en tan pocos días."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-17",
+    "ciudad": "Barcelona",
+    "pais": "España",
+    "lat": 41.3874,
+    "lng": 2.1686,
+    "titulo": "La alegría compartida",
+    "relato": "AVE hacia Barcelona. Con mamá y mis hermanas iremos al Park Güell, un lugar ligado también a recuerdos, música e historias compartidas. Y después, algo completamente distinto: Misa en la Sagrada Familia. Entrar juntos en ese templo y celebrar a Jesús en medio de tanta belleza."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-18",
+    "ciudad": "Tortosa",
+    "pais": "España",
+    "lat": 40.8126,
+    "lng": 0.5211,
+    "titulo": "Volver a las raíces de la Consolación",
+    "relato": "Llegar a la Casa Madre de las Hermanas de Nuestra Señora de la Consolación y rezar ante la tumba de Santa María Rosa Molas, precisamente en 2026, a 150 años de su Pascua. No será solamente conocer el lugar donde vivió: será encontrarme con una mujer cuya manera de seguir a Jesús terminó alcanzando también mi propia historia. Regresaremos a Barcelona y cerraremos el día en familia, recorriendo el Arco de Triunfo y La Rambla."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-19",
+    "ciudad": "Lisboa",
+    "pais": "Portugal",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "titulo": "Seguir andando",
+    "relato": "Llegada a Portugal. Unas horas para conocer Lisboa: Praça do Comércio, Baixa, Rua Augusta, Rossio y, si el tiempo acompaña, Alfama. Una ciudad nueva en medio de un viaje que poco a poco empieza a convertirse en peregrinación."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-19",
+    "ciudad": "Fátima",
+    "pais": "Portugal",
+    "lat": 39.6316,
+    "lng": -8.6732,
+    "titulo": "Con María, hacia Jesús",
+    "relato": "Llegar al Santuario de Nuestra Señora de Fátima, estar frente a la Capelinha das Aparições, participar de la Misa, rezar y hacer silencio. Presentar allí personas, nombres, agradecimientos, búsquedas y todo aquello que llevo conmigo. María no como destino final del camino, sino como aquella que siempre vuelve a decir: “Hagan lo que Él les diga”."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-19",
+    "ciudad": "Valença do Minho",
+    "pais": "Portugal",
+    "lat": 42.0306,
+    "lng": -8.6431,
+    "titulo": "La víspera del Camino",
+    "relato": "Viaje nocturno hacia Valença. Llegar pasada la medianoche, dormir unas horas y saber que al despertar ya no habrá avión, tren ni autobús que me lleve: durante cinco días, el camino dependerá de mis propios pasos."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-20",
+    "ciudad": "Tui",
+    "pais": "España",
+    "lat": 42.0467,
+    "lng": -8.6444,
+    "titulo": "Camino – día 1: animarme a comenzar",
+    "relato": "Salir de la Fortaleza de Valença, cruzar caminando el Miño y entrar a España. Catedral de Tui, Ponte das Febres, O Porriño y Mos. El primer aprendizaje será sencillo: para llegar hay que empezar a caminar."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-21",
+    "ciudad": "Pontevedra",
+    "pais": "España",
+    "lat": 42.431,
+    "lng": -8.6444,
+    "titulo": "Camino – día 2: perseverar",
+    "relato": "Una de las jornadas más largas. Redondela, Arcade, Ponte Sampaio y finalmente Pontevedra. Cuando aparezca el cansancio, recordar que peregrinar también significa descubrir que uno puede seguir dando un paso más. Al llegar, encuentro con la Virgen Peregrina."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-22",
+    "ciudad": "Caldas de Reis",
+    "pais": "España",
+    "lat": 42.6054,
+    "lng": -8.6419,
+    "titulo": "Camino – día 3: aprender el ritmo",
+    "relato": "Aldeas, senderos y campos de Galicia hasta Caldas. Ya no se trata de llegar rápido. Se trata de aprender a caminar, mirar, escuchar, agradecer y dejar espacio para que Dios hable también en el silencio."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-23",
+    "ciudad": "Padrón",
+    "pais": "España",
+    "lat": 42.7381,
+    "lng": -8.6578,
+    "titulo": "Camino – día 4: caminar sobre las huellas de otros",
+    "relato": "Llegada a Padrón, Iglesia de Santiago y el Pedrón vinculado por la tradición jacobea a la llegada de los restos del Apóstol. Recordar que mi camino forma parte de otro muchísimo más grande, recorrido por millones antes que yo."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-24",
+    "ciudad": "Santiago de Compostela",
+    "pais": "España",
+    "lat": 42.8805,
+    "lng": -8.5457,
+    "titulo": "Llegar y permanecer",
+    "relato": "Camino – día 5: llegar (24/10)\nLos últimos kilómetros. Y finalmente la Praza do Obradoiro. Frente a la Catedral no hará falta hacer demasiado. Llegar, mirar, agradecer. Tal vez emocionarme. Tal vez guardar silencio. Entender que la meta también fue cada paso que me trajo hasta allí.\n\nPermanecer (25/10)\nDespués de llegar, quedarme. Entrar en la Catedral, bajar a la tumba del Apóstol Santiago, participar de la Misa del Peregrino, recibir la Compostela y recorrer despacio la ciudad. Porque después de caminar también hace falta detenerse para comprender lo vivido."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-26",
+    "ciudad": "París",
+    "pais": "Francia",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "titulo": "La belleza",
+    "relato": "Llegada a París. Sena, Notre-Dame, Île de la Cité y Torre Eiffel. Después de tantos días de Camino, simplemente permitirme contemplar una ciudad que alguna vez estuvo muy lejos y que ahora está frente a mis ojos."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-27",
+    "ciudad": "Roma",
+    "pais": "Italia",
+    "lat": 41.9028,
+    "lng": 12.4964,
+    "titulo": "Hacia el corazón de la Iglesia",
+    "relato": "Hacia el corazón de la Iglesia (27/10)\nÚltimas horas en París y viaje a Roma. Llegada a la Hospedería de la Iglesia Nacional Argentina. Empieza otro capítulo de la peregrinación.\n\nPedro (28/10)\nBasílica y Plaza de San Pedro. Estar físicamente en uno de los lugares desde donde la Iglesia universal ha caminado durante siglos. Y recordar que detrás de toda institución, templo e historia sigue estando aquella pregunta sencilla de Jesús: “¿Quién dicen ustedes que soy yo?”\n\nFrancisco: gracias (30/10)\nLlegar a Santa María la Mayor y rezar ante la tumba del Papa Francisco. Un gesto profundamente personal de gratitud hacia un pastor cuya manera de hablar de periferias, fraternidad, encuentro y servicio también acompañó mi manera de comprender la fe y el compromiso con los demás."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-29",
+    "ciudad": "Asís",
+    "pais": "Italia",
+    "lat": 43.0707,
+    "lng": 12.6196,
+    "titulo": "Francisco: volver al Evangelio",
+    "relato": "Uno de los días más esperados. Basílica y tumba de San Francisco de Asis, Santa Clara, San Damiano y la Porciúncula. Estar allí en 2026, a 800 años de la muerte de Francisco, tiene un significado especial. Volver a la sencillez, la fraternidad, los pobres, la creación y aquella vida que quiso tener al Evangelio como regla."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-10-31",
+    "ciudad": "Dublín",
+    "pais": "Irlanda",
+    "lat": 53.3498,
+    "lng": -6.2603,
+    "titulo": "La amistad y compartir la vida",
+    "relato": "La amistad (31/10)\nLlegada a Irlanda y reencuentro con Emilse y Rocio. Después de tantos lugares extraordinarios, recordar otra vez que Dios también se manifiesta en algo mucho más cotidiano: los vínculos que nos regala la vida.\n\nCompartir la vida (01/11)\nTrinity College, Liffey, parques, iglesias y calles de Dublín, pero sin la necesidad de convertir el día en una carrera turística. Conocer la ciudad desde alguien que vive allí. Estar, conversar y compartir."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-11-07",
+    "ciudad": "Buenos Aires",
+    "pais": "Argentina",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "titulo": "La Consolación, el Papa y el último tramo",
+    "relato": "La Consolación vuelve a reunirnos (07/11)\nEmpiezan a llegar los chicos del Movimiento Consolación para el Mundo a CABA. Reencuentros, abrazos y preparación para vivir juntos la visita del Papa. El viaje que comenzó visitando la Casa Madre de María Rosa empieza a cerrarse nuevamente en comunidad.\n\nLeón XIV llega a Argentina (08/11)\nComienzan los días de la visita apostólica del Papa. Vivir su llegada junto a una Iglesia que se prepara para encontrarse con el sucesor de Pedro.\n\nMisa con el Papa (09/11)\nA las 11:30, Santa Misa presidida por León XIV en el Monumento de los Españoles. Celebrar a Jesús junto al Movimiento y miles de personas. Después de Roma y de haber estado ante la tumba de Francisco, encontrarme ahora con la Iglesia viva reunida alrededor de León XIV.\n\nVigilia con los jóvenes (10/11)\nA las 20:15, Vigilia con León XIV en el Monumento de los Españoles. Vivirla junto a los jóvenes y al Movimiento. Rezar, cantar, encontrarnos y volver a preguntarnos qué quiere Jesús de nuestra generación."
+  },
+  {
+    "tipo": "visitado",
+    "fecha": "2026-11-11",
+    "ciudad": "Luján",
+    "pais": "Argentina",
+    "lat": -34.5703,
+    "lng": -59.105,
+    "titulo": "A los pies de María",
+    "relato": "A las 10:00, Misa con León XIV en la plaza de la Basílica de Nuestra Señora de Luján. El último día completo del viaje termina ante María. Como en Fátima, otra vez ella. Y como siempre con María, para volver a Jesús."
+  }
+]
