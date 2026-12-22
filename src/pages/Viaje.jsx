@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import VisorFotos from '../components/VisorFotos'
 import { fechaLarga } from '../lib/formato'
 import { obtenerPublicado, urlFoto } from '../lib/viajes'
 
@@ -7,6 +8,7 @@ export default function Viaje() {
   const { id } = useParams()
   const [viaje, setViaje] = useState(undefined) // undefined = cargando, null = no existe
   const [error, setError] = useState('')
+  const [foto, setFoto] = useState(null) // índice de la foto abierta en el visor
 
   useEffect(() => {
     obtenerPublicado(id).then(setViaje, () =>
@@ -38,17 +40,26 @@ export default function Viaje() {
             <ul className="galeria" aria-label="Fotos">
               {viaje.fotos.map((f, i) => (
                 <li key={f}>
-                  <a href={urlFoto(f)} target="_blank" rel="noopener noreferrer">
-                    <img
-                      src={urlFoto(f)}
-                      alt={`Foto ${i + 1} de ${viaje.titulo}`}
-                      loading="lazy"
-                    />
-                  </a>
+                  <button
+                    type="button"
+                    className="foto-boton"
+                    onClick={() => setFoto(i)}
+                    aria-label={`Ampliar foto ${i + 1} de ${viaje.titulo}`}
+                  >
+                    <img src={urlFoto(f)} alt="" loading="lazy" />
+                  </button>
                 </li>
               ))}
             </ul>
           )}
+
+          <VisorFotos
+            fotos={viaje.fotos.map(urlFoto)}
+            titulo={viaje.titulo}
+            indice={foto}
+            onCambiar={setFoto}
+            onCerrar={() => setFoto(null)}
+          />
 
           {viaje.drive_url && (
             <p>
